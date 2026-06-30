@@ -1,0 +1,1 @@
+# 20260609-pratica-git-info1
